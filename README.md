@@ -19,6 +19,8 @@
 
 ---
 
+<img src="img/Project%20Architecture.png" alt="Project Architecture" width="900"/>
+
 ## 📌 Project Overview
 
 This project demonstrates a parallel ETL pipeline built with **Apache Airflow** on **AWS EC2**.
@@ -39,14 +41,6 @@ The workflow is designed with parallel Airflow task execution to improve runtime
 - Join weather data with city lookup data inside PostgreSQL
 - Export final joined data back to Amazon S3
 - Document AWS IAM, RDS, S3, and Airflow setup steps
-
----
-
-## 🏗️ Architecture Diagram
-
-<p align="center">
-<img src="img/Project%20Architecture.png" alt="Project Architecture" width="900"/>
-</p>
 
 ---
 
